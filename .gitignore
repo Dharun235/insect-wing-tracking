@@ -13,10 +13,12 @@ insect-venv/
 .coverage.*
 *.egg-info/
 sam2/
+.cache/
 
 # data / generated outputs
 data/
 output/
+output/heartbeat/
 *.zip
 *.mp4
 *.avi

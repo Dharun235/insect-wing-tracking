@@ -1,9 +1,8 @@
 # Insect tracking
 
-See the workflow guide for the task you are running:
+Current workflows:
 
 - [WINGS.md](WINGS.md) — wing extraction.
-- [SPIDER.md](SPIDER.md) — spider extraction.
+- [SPIDER.md](SPIDER.md) — spider heartbeat extraction.
 
-All local tools accept input/output path arguments. Generated `data/` and
-`output/` files are ignored by Git.
+Generated `data/` and `output/` files are ignored by Git.
